@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+
+# Distribution (binaries go to GitHub Releases)
+AshtpGraphPlot/
+*.rar
+graphplot_linux
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.user
